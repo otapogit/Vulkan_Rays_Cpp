@@ -25,4 +25,4 @@ The codebase is organized into two main layers:
 ## Demo & Thesis
 
 * **Demo Video:** [Watch the system showcase](#) *(https://github.com/otapogit/Vulkan_Rays_Cpp/raw/master/demovideo.mp4)*
-* **Master's Thesis:** [Read the full thesis document (Spanish)](#) *(Link coming soon)*
+* **Master's Thesis:** [Read the full thesis document (Spanish)](#) *(https://github.com/otapogit/TFG_Procedural/blob/main/Thesis_carlos_turro.pdf)*
